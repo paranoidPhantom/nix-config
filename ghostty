@@ -3,3 +3,4 @@ quick-terminal-position = bottom
 background-opacity = 0.95
 background-blur=macos-glass-regular
 confirm-close-surface=false
+macos-icon=xray
