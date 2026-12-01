@@ -57,6 +57,7 @@
     "ghostty"
     "zed"
     "obs"
+    "docker-desktop"
 
     # Browsers
     "zen"
