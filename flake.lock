@@ -331,7 +331,24 @@
         "mac-app-util": "mac-app-util",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
-        "nixpkgs": "nixpkgs_5"
+        "nixpkgs": "nixpkgs_5",
+        "rtg-tap": "rtg-tap"
+      }
+    },
+    "rtg-tap": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795932044,
+        "narHash": "sha256-P5u2T2GiYoEygKH4HFnRgs/7E27djJpKSnvWDQwkxW8=",
+        "owner": "bercly0b",
+        "repo": "homebrew-rtg",
+        "rev": "b661e4f7a19cce2dcdad916cfbf409d9e6b024f3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "bercly0b",
+        "repo": "homebrew-rtg",
+        "type": "github"
       }
     },
     "systems": {

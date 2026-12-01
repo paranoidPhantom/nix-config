@@ -41,6 +41,7 @@
   formulae = [
     # Shell
     "zsh-autocomplete"
+    "bercly0b/rtg/rtg"
 
     # Development
     "opencode"

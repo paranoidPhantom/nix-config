@@ -42,6 +42,11 @@
       url = "github:TheBoredTeam/homebrew-boring-notch";
       flake = false;
     };
+
+    rtg-tap = {
+      url = "github:bercly0b/homebrew-rtg";
+      flake = false;
+    };
   };
 
   outputs = { self, nixpkgs, nix-darwin, home-manager, mac-app-util, nix-homebrew, homebrew-core, homebrew-cask, boring-notch-tap, ... }@inputs:
@@ -68,9 +73,11 @@
               "homebrew/homebrew-core" = homebrew-core;
               "homebrew/homebrew-cask" = homebrew-cask;
               "TheBoredTeam/homebrew-boring-notch" = boring-notch-tap;
+              "bercly0b/homebrew-rtg" = inputs.rtg-tap;
             };
             mutableTaps = false;
             trust = {
+              formulae = [ "bercly0b/rtg/rtg" ];
               casks = [ "theboredteam/boring-notch/boring-notch" ];
             };
           };
