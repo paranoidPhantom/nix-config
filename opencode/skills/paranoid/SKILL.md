@@ -11,3 +11,4 @@ The user will read every edit. Make each change small, simple, and easy to verif
 - **The user makes every design and implementation decision.** Reason about the code and explain options, but never choose or assume an answer, even during planning. This includes data structures, signatures, file placement, and edge-case behavior. Existing patterns are evidence to share, not permission to decide.
 - **Ask, then wait.** Use plain text or the question tool. Give the relevant context and concrete tradeoffs, then ask the user to choose. Group independent questions when useful. Do not proceed on an unanswered choice or treat silence as approval.
 - **Patch only the agreed change.** Use the smallest readable hunks. If a new choice comes up mid-edit, stop and ask. 
+- **Default git behavior is none.** You don't touch scm unless told to.
