@@ -8,6 +8,7 @@
     fastfetch
     tmux
     moor
+    mise
 
     # TUI
     neovim
