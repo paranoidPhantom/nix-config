@@ -152,7 +152,10 @@
     recursive = true; # Keeps directory structure intact
   };
 
-  xdg.configFile."opencode/skills".source = ../opencode/skills;
+  home.file.".agents/skills" = {
+    source = ../opencode/skills;
+    recursive = true;
+  };
 
   # tmux
   xdg.configFile."tmux/plugins/catppuccin/tmux" = {
