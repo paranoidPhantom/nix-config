@@ -152,6 +152,8 @@
     recursive = true; # Keeps directory structure intact
   };
 
+  xdg.configFile."opencode/skills".source = ../opencode/skills;
+
   # tmux
   xdg.configFile."tmux/plugins/catppuccin/tmux" = {
     source = builtins.fetchGit {
