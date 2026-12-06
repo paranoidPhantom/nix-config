@@ -338,11 +338,11 @@
     "rtg-tap": {
       "flake": false,
       "locked": {
-        "lastModified": 1795932044,
-        "narHash": "sha256-P5u2T2GiYoEygKH4HFnRgs/7E27djJpKSnvWDQwkxW8=",
+        "lastModified": 1796548786,
+        "narHash": "sha256-gl+C1z8VWB2STTjXvqg291LLI72H9i6Rq8paMa0uN3s=",
         "owner": "bercly0b",
         "repo": "homebrew-rtg",
-        "rev": "b661e4f7a19cce2dcdad916cfbf409d9e6b024f3",
+        "rev": "00bcdcff3d058574b9849122b590d6485a60f668",
         "type": "github"
       },
       "original": {
