@@ -57,7 +57,6 @@
     # Development
     "ghostty"
     "zed"
-    "obs"
     "docker-desktop"
     "dsh-tauri/desktop/deepseek-harness"
 
@@ -91,6 +90,7 @@
     "gimp"
     "handbrake-app"
     "libreoffice"
+    "obs"
 
     # Misc
     "Roblox"
