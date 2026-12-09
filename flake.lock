@@ -54,6 +54,22 @@
         "type": "github"
       }
     },
+    "dsh-desktop-tap": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796730831,
+        "narHash": "sha256-ZEDIi26QD04xqNhAnHZY/5+H4qjfHBIUMJf43lZcwjM=",
+        "owner": "dsh-tauri",
+        "repo": "homebrew-desktop",
+        "rev": "e507f127eb51f5e345ffdadef65cbe2c47663a7e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "dsh-tauri",
+        "repo": "homebrew-desktop",
+        "type": "github"
+      }
+    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -325,6 +341,7 @@
       "inputs": {
         "boring-notch-tap": "boring-notch-tap",
         "brew-src": "brew-src",
+        "dsh-desktop-tap": "dsh-desktop-tap",
         "home-manager": "home-manager",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",

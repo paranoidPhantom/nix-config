@@ -59,6 +59,7 @@
     "zed"
     "obs"
     "docker-desktop"
+    "dsh-tauri/desktop/deepseek-harness"
 
     # Browsers
     "zen"
