@@ -80,7 +80,6 @@
     "stats"
     "cleanshot"
     "happ"
-    "TheBoredTeam/boring-notch/boring-notch"
 
     # Media
     "vlc"
