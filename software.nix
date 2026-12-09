@@ -86,7 +86,6 @@
     "vlc"
     "transmission"
     "gimp"
-    "handbrake-app"
     "libreoffice"
     "obs"
 
