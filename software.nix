@@ -14,7 +14,6 @@
     neovim
     lazygit
     glow
-    podman-tui
 
     # Utilities
     ffmpeg
@@ -22,7 +21,6 @@
     gh
     todoist-cli
     rtk
-    podman
     whisper-cpp
 
     # Web development
