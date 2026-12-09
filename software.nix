@@ -34,6 +34,9 @@
     # Haskell
     ghc
     haskell-language-server
+
+    # Math
+    lean
   ];
 
   # Homebrew formulae
